@@ -1,0 +1,18 @@
+body {
+    background: #0f0f0f;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+}
+
+button {
+    background: #c9a14a;
+    padding: 10px;
+    border: none;
+    font-weight: bold;
+}
+
+input, select {
+    margin: 10px;
+    padding: 8px;
+}
